@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GCSE Exam Timetable Review — Yusuf Zulfiqar 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --paper: #faf9f7;
+    --accent: #2563eb;
+    --accent-light: #dbeafe;
+    --red: #dc2626;
+    --red-light: #fef2f2;
+    --red-border: #fecaca;
+    --amber: #d97706;
+    --amber-light: #fffbeb;
+    --amber-border: #fde68a;
+    --green: #16a34a;
+    --green-light: #f0fdf4;
+    --green-border: #bbf7d0;
+    --slate: #64748b;
+    --divider: #e2e8f0;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+    --hover-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 48px 24px 40px;
+    border-bottom: 3px solid var(--ink);
+    margin-bottom: 40px;
+  }
+
+  .header-badge {
+    display: inline-block;
+    background: var(--ink);
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .header .subtitle {
+    font-size: 1.05rem;
+    color: var(--slate);
+  }
+
+  .meta-row {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+
+  .meta-item {
+    font-size: 0.85rem;
+    color: var(--slate);
+  }
+
+  .meta-item strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Section */
+  .section {
+    margin-bottom: 44px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 6px;
+  }
+
+  .section-desc {
+    color: var(--slate);
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+    max-width: 680px;
+  }
+
+  /* Status Banner */
+  .status-banner {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+  }
+
+  .status-card {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1.5px solid;
+  }
+
+  .status-card.ok { background: var(--green-light); border-color: var(--green-border); }
+  .status-card.warn { background: var(--amber-light); border-color: var(--amber-border); }
+  .status-card.alert { background: var(--red-light); border-color: var(--red-border); }
+
+  .status-card .icon { font-size: 1.4rem; margin-bottom: 6px; }
+  .status-card .label { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .status-card.ok .label { color: var(--green); }
+  .status-card.warn .label { color: var(--amber); }
+  .status-card.alert .label { color: var(--red); }
+  .status-card .value { font-size: 1.5rem; font-weight: 700; }
+  .status-card .detail { font-size: 0.82rem; color: var(--slate); margin-top: 2px; }
+
+  /* Subjects Grid */
+  .subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 12px;
+  }
+
+  .subject-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid var(--divider);
+    transition: box-shadow 0.2s;
+  }
+
+  .subject-row:hover { box-shadow: var(--hover-shadow); }
+
+  .subject-name {
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+
+  .subject-meta {
+    font-size: 0.78rem;
+    color: var(--slate);
+    margin-top: 2px;
+  }
+
+  .subject-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--green);
+    white-space: nowrap;
+  }
+
+  /* Alert Cards */
+  .alert-card {
+    padding: 24px;
+    border-radius: 12px;
+    border-left: 4px solid;
+    margin-bottom: 16px;
+    background: white;
+    box-shadow: var(--card-shadow);
+  }
+
+  .alert-card.critical { border-left-color: var(--red); }
+  .alert-card.warning { border-left-color: var(--amber); }
+  .alert-card.info { border-left-color: var(--accent); }
+
+  .alert-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .alert-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 3px 10px;
+    border-radius: 100px;
+  }
+
+  .alert-card.critical .alert-tag { background: var(--red-light); color: var(--red); }
+  .alert-card.warning .alert-tag { background: var(--amber-light); color: var(--amber); }
+  .alert-card.info .alert-tag { background: var(--accent-light); color: var(--accent); }
+
+  .alert-title {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .alert-body {
+    font-size: 0.9rem;
+    color: #334155;
+    line-height: 1.65;
+  }
+
+  .alert-body strong { color: var(--ink); }
+
+  /* Timetable */
+  .timetable-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--divider);
+    background: white;
+    box-shadow: var(--card-shadow);
+  }
+
+  table.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+
+  table.timetable thead th {
+    background: var(--ink);
+    color: white;
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 12px 14px;
+    text-align: left;
+    position: sticky;
+    top: 0;
+  }
+
+  table.timetable tbody tr {
+    border-bottom: 1px solid var(--divider);
+    transition: background 0.15s;
+  }
+
+  table.timetable tbody tr:last-child { border-bottom: none; }
+  table.timetable tbody tr:hover { background: #f8fafc; }
+
+  table.timetable td {
+    padding: 11px 14px;
+    vertical-align: top;
+  }
+
+  .date-cell {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .time-cell { white-space: nowrap; }
+
+  .subject-cell { font-weight: 500; }
+
+  .component-cell {
+    font-size: 0.82rem;
+    color: var(--slate);
+  }
+
+  .row-clash {
+    background: var(--red-light) !important;
+  }
+
+  .row-clash td:first-child::before {
+    content: '⚠';
+    margin-right: 4px;
+  }
+
+  .row-query {
+    background: var(--amber-light) !important;
+  }
+
+  .row-heavy {
+    background: #f0f4ff !important;
+  }
+
+  .tag-sm {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+
+  .tag-clash { background: var(--red-light); color: var(--red); }
+  .tag-query { background: var(--amber-light); color: var(--amber); }
+  .tag-heavy { background: var(--accent-light); color: var(--accent); }
+
+  /* Action Plan */
+  .action-grid {
+    display: grid;
+    gap: 16px;
+  }
+
+  .action-item {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 16px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--divider);
+    box-shadow: var(--card-shadow);
+    transition: box-shadow 0.2s;
+  }
+
+  .action-item:hover { box-shadow: var(--hover-shadow); }
+
+  .action-number {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ink);
+    color: white;
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    border-radius: 10px;
+  }
+
+  .action-content h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .action-content p {
+    font-size: 0.88rem;
+    color: #475569;
+    line-height: 1.55;
+  }
+
+  .action-meta {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+
+  .action-meta span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 100px;
+    background: #f1f5f9;
+    color: var(--slate);
+  }
+
+  .action-meta span.urgent {
+    background: var(--red-light);
+    color: var(--red);
+  }
+
+  /* Heavy Days */
+  .heavy-days-grid {
+    display: grid;
+    gap: 12px;
+  }
+
+  .heavy-day {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid var(--divider);
+    box-shadow: var(--card-shadow);
+  }
+
+  .heavy-day-date {
+    font-weight: 700;
+    font-size: 0.9rem;
+    min-width: 120px;
+  }
+
+  .heavy-day-load {
+    flex: 1;
+    font-size: 0.85rem;
+    color: #475569;
+  }
+
+  .heavy-day-hours {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--red);
+    white-space: nowrap;
+  }
+
+  /* Stakeholder grid */
+  .stakeholder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .stakeholder-card {
+    padding: 24px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--divider);
+    box-shadow: var(--card-shadow);
+  }
+
+  .stakeholder-card h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .stakeholder-card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .stakeholder-card li {
+    font-size: 0.85rem;
+    color: #475569;
+    padding: 6px 0;
+    border-bottom: 1px solid #f1f5f9;
+    line-height: 1.5;
+  }
+
+  .stakeholder-card li:last-child { border-bottom: none; }
+
+  .stakeholder-card li::before {
+    content: '→ ';
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* Print styles */
+  @media print {
+    body { background: white; font-size: 11pt; }
+    .container { max-width: 100%; padding: 20px; }
+    .header { padding: 24px 0; }
+    .header h1 { font-size: 1.8rem; }
+    .action-item, .alert-card, .subject-row, .stakeholder-card, .heavy-day {
+      break-inside: avoid;
+      box-shadow: none;
+    }
+    .timetable-wrapper { box-shadow: none; }
+    table.timetable { font-size: 0.78rem; }
+    .no-print { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    .header h1 { font-size: 1.8rem; }
+    .meta-row { gap: 16px; }
+    .status-banner { flex-direction: column; }
+    .subjects-grid { grid-template-columns: 1fr; }
+    .stakeholder-grid { grid-template-columns: 1fr; }
+    .action-item { grid-template-columns: 44px 1fr; }
+    .action-number { width: 44px; height: 44px; font-size: 1.1rem; }
+  }
+
+  /* Divider */
+  .divider {
+    border: none;
+    height: 1px;
+    background: var(--divider);
+    margin: 44px 0;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--slate);
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--divider);
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-badge">King Edward's School Birmingham</div>
+    <h1>GCSE Exam Timetable Review</h1>
+    <div class="subtitle">Yusuf Zulfiqar — Summer 2026</div>
+    <div class="meta-row">
+      <div class="meta-item"><strong>Candidate No:</strong> 2264</div>
+      <div class="meta-item"><strong>Reg Group:</strong> 5A</div>
+      <div class="meta-item"><strong>Year:</strong> 5</div>
+      <div class="meta-item"><strong>Reviewed:</strong> 2 March 2026</div>
+    </div>
+  </div>
+
+  <!-- STATUS OVERVIEW -->
+  <div class="status-banner">
+    <div class="status-card ok">
+      <div class="icon">✓</div>
+      <div class="label">Subjects Entered</div>
+      <div class="value">10 of 10</div>
+      <div class="detail">All components present</div>
+    </div>
+    <div class="status-card alert">
+      <div class="icon">⚠</div>
+      <div class="label">Timetable Clashes</div>
+      <div class="value">2 clashes</div>
+      <div class="detail">Require staggered sittings</div>
+    </div>
+    <div class="status-card warn">
+      <div class="icon">?</div>
+      <div class="label">Queries to Raise</div>
+      <div class="value">1 query</div>
+      <div class="detail">RS Islam paper duration</div>
+    </div>
+  </div>
+
+  <!-- SUBJECT VERIFICATION -->
+  <div class="section">
+    <div class="section-label">Part 1</div>
+    <div class="section-title">Subject Entry Verification</div>
+    <div class="section-desc">All 10 GCSE subjects confirmed with the correct number of examination components and boards.</div>
+
+    <div class="subjects-grid">
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">English Language</div>
+          <div class="subject-meta">CIE 0990 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">English Literature</div>
+          <div class="subject-meta">CIE 0992 · 3 components</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Mathematics (Higher)</div>
+          <div class="subject-meta">Edexcel 4MA1H · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Biology</div>
+          <div class="subject-meta">Edexcel 4BI1 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Chemistry</div>
+          <div class="subject-meta">Edexcel 4CH1 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Physics</div>
+          <div class="subject-meta">Edexcel 4PH1 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Geography</div>
+          <div class="subject-meta">Edexcel 4GE1 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Religious Studies A</div>
+          <div class="subject-meta">AQA 8062 · 2 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Latin</div>
+          <div class="subject-meta">WJEC C990 · 3 components</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+      <div class="subject-row">
+        <div>
+          <div class="subject-name">Classical Greek</div>
+          <div class="subject-meta">OCR J292 · 3 papers</div>
+        </div>
+        <div class="subject-check">✓ Confirmed</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ISSUES REQUIRING ACTION -->
+  <div class="section">
+    <div class="section-label">Part 2</div>
+    <div class="section-title">Issues Requiring Attention</div>
+    <div class="section-desc">The following items need to be confirmed or resolved with the Exams Office before the examination period begins.</div>
+
+    <div class="alert-card critical">
+      <div class="alert-header">
+        <span class="alert-tag">Clash</span>
+        <span class="alert-title">Friday 8 May — 09:00 double booking</span>
+      </div>
+      <div class="alert-body">
+        <strong>Latin Language</strong> (WJEC C990U10-1, 1h 30m) and <strong>English Literature: Poetry &amp; Prose</strong> (CIE 0992/12, 1h 30m) are both scheduled for 09:00. The school must arrange staggered sittings with supervised isolation between papers. This means Yusuf could be in exam conditions for <strong>3+ hours continuously</strong> that morning. His medical access arrangements for glucose monitoring and treatment must be accommodated throughout the extended session.
+      </div>
+    </div>
+
+    <div class="alert-card critical">
+      <div class="alert-header">
+        <span class="alert-tag">Clash</span>
+        <span class="alert-title">Thursday 21 May — 13:00 double booking</span>
+      </div>
+      <div class="alert-body">
+        <strong>English Language: Directed Writing &amp; Composition</strong> (CIE 0990/21, 2h 00m) and <strong>Latin Literature: Narratives</strong> (WJEC C990UA0-1, 1h 00m) are both scheduled for 13:00. Again, staggered sittings with supervised isolation will be required — a potential <strong>3+ hour continuous afternoon session</strong>. Medical access arrangements must cover the full duration.
+      </div>
+    </div>
+
+    <div class="alert-card warning">
+      <div class="alert-header">
+        <span class="alert-tag">Query</span>
+        <span class="alert-title">Tuesday 12 May — RS Islam paper shows 0h 00m duration</span>
+      </div>
+      <div class="alert-body">
+        The entry for <strong>8062/15: Religious Studies Paper 1-5 Islam</strong> shows a duration of 0h 00m. This is likely because Buddhism (8062/11) and Islam (8062/15) form a combined Paper 1 sitting of 1h 45m total. However, this should be verified with the Exams Office to confirm Yusuf receives the full time allocation and that both sections are properly entered.
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- MEDICAL ACCESS ARRANGEMENTS -->
+  <div class="section">
+    <div class="section-label">Part 3</div>
+    <div class="section-title">Medical Access Arrangements — High-Load Days</div>
+    <div class="section-desc">The following days involve significant time under exam conditions. Yusuf's approved access arrangements for glucose monitoring, testing, and treatment must be confirmed for every session — particularly the extended clash sessions where normal break access may be restricted.</div>
+
+    <div class="heavy-days-grid">
+      <div class="heavy-day">
+        <div class="heavy-day-date">Fri 8 May</div>
+        <div class="heavy-day-load">Latin + Eng Lit clash (staggered AM session)</div>
+        <div class="heavy-day-hours">3h+ continuous</div>
+      </div>
+      <div class="heavy-day">
+        <div class="heavy-day-date">Mon 11 May</div>
+        <div class="heavy-day-load">Eng Lit Drama + Unseen (AM) · Classical Greek (PM)</div>
+        <div class="heavy-day-hours">3h 30m total</div>
+      </div>
+      <div class="heavy-day">
+        <div class="heavy-day-date">Tue 12 May</div>
+        <div class="heavy-day-load">Religious Studies (AM) · Biology Paper 1 (PM)</div>
+        <div class="heavy-day-hours">3h 45m total</div>
+      </div>
+      <div class="heavy-day">
+        <div class="heavy-day-date">Thu 21 May</div>
+        <div class="heavy-day-load">Eng Lang + Latin Lit clash (staggered PM session)</div>
+        <div class="heavy-day-hours">3h+ continuous</div>
+      </div>
+      <div class="heavy-day">
+        <div class="heavy-day-date">Wed 3 Jun</div>
+        <div class="heavy-day-load">Mathematics Paper 2 (AM) · Geography Human (PM)</div>
+        <div class="heavy-day-hours">3h 45m total</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- FULL TIMETABLE -->
+  <div class="section">
+    <div class="section-label">Part 4</div>
+    <div class="section-title">Complete Examination Timetable</div>
+    <div class="section-desc">24 examination components across 6 weeks. Highlighted rows indicate clashes, queries, or heavy days requiring attention.</div>
+
+    <div class="timetable-wrapper">
+      <table class="timetable">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Duration</th>
+            <th>Subject</th>
+            <th>Component</th>
+            <th>Board</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="date-cell">Wed 6 May</td>
+            <td class="time-cell">13:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">English Language</td>
+            <td class="component-cell">0990/11: Reading</td>
+            <td>CIE</td>
+            <td></td>
+          </tr>
+          <tr class="row-clash">
+            <td class="date-cell">Fri 8 May</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 30m</td>
+            <td class="subject-cell">Latin</td>
+            <td class="component-cell">C990U10-1: Language</td>
+            <td>WJEC</td>
+            <td><span class="tag-sm tag-clash">Clash</span></td>
+          </tr>
+          <tr class="row-clash">
+            <td class="date-cell">Fri 8 May</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 30m</td>
+            <td class="subject-cell">English Literature</td>
+            <td class="component-cell">0992/12: Poetry &amp; Prose</td>
+            <td>CIE</td>
+            <td><span class="tag-sm tag-clash">Clash</span></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Mon 11 May</td>
+            <td class="time-cell">09:00</td>
+            <td>0h 45m</td>
+            <td class="subject-cell">English Literature</td>
+            <td class="component-cell">0992/32: Drama (Open Text)</td>
+            <td>CIE</td>
+            <td><span class="tag-sm tag-heavy">Heavy day</span></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Mon 11 May</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 15m</td>
+            <td>English Literature</td>
+            <td class="component-cell">0992/42: Unseen</td>
+            <td>CIE</td>
+            <td></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Mon 11 May</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 30m</td>
+            <td class="subject-cell">Classical Greek</td>
+            <td class="component-cell">J292/01: Language</td>
+            <td>OCR</td>
+            <td></td>
+          </tr>
+          <tr class="row-query">
+            <td class="date-cell">Tue 12 May</td>
+            <td class="time-cell">09:00</td>
+            <td>0h 00m</td>
+            <td class="subject-cell">Religious Studies</td>
+            <td class="component-cell">8062/15: Paper 1-5 Islam</td>
+            <td>AQA</td>
+            <td><span class="tag-sm tag-query">Query</span></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Tue 12 May</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 45m</td>
+            <td class="subject-cell">Religious Studies</td>
+            <td class="component-cell">8062/11: Paper 1-1 Buddhism</td>
+            <td>AQA</td>
+            <td><span class="tag-sm tag-heavy">Heavy day</span></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Tue 12 May</td>
+            <td class="time-cell">13:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">Biology</td>
+            <td class="component-cell">4BI1 1B: Paper 1</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Wed 13 May</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 10m</td>
+            <td class="subject-cell">Geography</td>
+            <td class="component-cell">4GE1 01: Physical Geography</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Thu 14 May</td>
+            <td class="time-cell">09:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">Mathematics</td>
+            <td class="component-cell">4MA1 1H: Paper 1 (Higher)</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Fri 15 May</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 15m</td>
+            <td class="subject-cell">Latin</td>
+            <td class="component-cell">C990U20-1: Lit &amp; Sources</td>
+            <td>WJEC</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Mon 18 May</td>
+            <td class="time-cell">09:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">Chemistry</td>
+            <td class="component-cell">4CH1 1C: Paper 1</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Wed 20 May</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 45m</td>
+            <td class="subject-cell">Religious Studies</td>
+            <td class="component-cell">8062/2A: Paper 2A</td>
+            <td>AQA</td>
+            <td></td>
+          </tr>
+          <tr class="row-clash">
+            <td class="date-cell">Thu 21 May</td>
+            <td class="time-cell">13:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">English Language</td>
+            <td class="component-cell">0990/21: Directed Writing &amp; Comp</td>
+            <td>CIE</td>
+            <td><span class="tag-sm tag-clash">Clash</span></td>
+          </tr>
+          <tr class="row-clash">
+            <td class="date-cell">Thu 21 May</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 00m</td>
+            <td class="subject-cell">Latin</td>
+            <td class="component-cell">C990UA0-1: Lit (Narratives)</td>
+            <td>WJEC</td>
+            <td><span class="tag-sm tag-clash">Clash</span></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Fri 22 May</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 00m</td>
+            <td class="subject-cell">Classical Greek</td>
+            <td class="component-cell">J292/02: Prose Literature</td>
+            <td>OCR</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Mon 1 Jun</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 00m</td>
+            <td class="subject-cell">Classical Greek</td>
+            <td class="component-cell">J292/05: Verse Literature</td>
+            <td>OCR</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Tue 2 Jun</td>
+            <td class="time-cell">09:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">Physics</td>
+            <td class="component-cell">4PH1 1P: Paper 1</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Wed 3 Jun</td>
+            <td class="time-cell">09:00</td>
+            <td>2h 00m</td>
+            <td class="subject-cell">Mathematics</td>
+            <td class="component-cell">4MA1 2H: Paper 2 (Higher)</td>
+            <td>Edexcel</td>
+            <td><span class="tag-sm tag-heavy">Heavy day</span></td>
+          </tr>
+          <tr class="row-heavy">
+            <td class="date-cell">Wed 3 Jun</td>
+            <td class="time-cell">13:00</td>
+            <td>1h 45m</td>
+            <td class="subject-cell">Geography</td>
+            <td class="component-cell">4GE1 02: Human Geography</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Mon 8 Jun</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 15m</td>
+            <td class="subject-cell">Biology</td>
+            <td class="component-cell">4BI1 2B: Paper 2</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Fri 12 Jun</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 15m</td>
+            <td class="subject-cell">Chemistry</td>
+            <td class="component-cell">4CH1 2C: Paper 2</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="date-cell">Mon 15 Jun</td>
+            <td class="time-cell">09:00</td>
+            <td>1h 15m</td>
+            <td class="subject-cell">Physics</td>
+            <td class="component-cell">4PH1 2P: Paper 2</td>
+            <td>Edexcel</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ACTION PLAN -->
+  <div class="section">
+    <div class="section-label">Part 5</div>
+    <div class="section-title">Action Plan</div>
+    <div class="section-desc">Prioritised actions for all stakeholders to complete before the examination period.</div>
+
+    <div class="action-grid">
+      <div class="action-item">
+        <div class="action-number">1</div>
+        <div class="action-content">
+          <h4>Confirm Timetable Clash Arrangements</h4>
+          <p>Email the Exams Officer to confirm staggered sitting arrangements for the two clashes on <strong>Friday 8 May (09:00)</strong> and <strong>Thursday 21 May (13:00)</strong>. Request written confirmation of the order of papers, supervision, isolation arrangements, and break protocols.</p>
+          <div class="action-meta">
+            <span class="urgent">Urgent — by mid-March</span>
+            <span>Owner: Parents</span>
+            <span>Stakeholder: Exams Officer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">2</div>
+        <div class="action-content">
+          <h4>Query RS Islam Paper Duration</h4>
+          <p>Confirm with the Exams Office that the 0h 00m duration for 8062/15 (Islam) is a display artefact of the combined Paper 1 sitting, and that Yusuf is correctly entered for both Buddhism and Islam within the 1h 45m allocation.</p>
+          <div class="action-meta">
+            <span class="urgent">Urgent — by mid-March</span>
+            <span>Owner: Parents</span>
+            <span>Stakeholder: Exams Officer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">3</div>
+        <div class="action-content">
+          <h4>Confirm Medical Access Arrangements for All Sessions</h4>
+          <p>Ensure Yusuf's approved access arrangements (glucose monitoring, testing, rest breaks, access to snacks and treatment) are confirmed for <strong>every examination session</strong> — with specific written confirmation that these apply during the extended clash sessions and on the 5 identified heavy-load days.</p>
+          <div class="action-meta">
+            <span class="urgent">Urgent — by end of March</span>
+            <span>Owner: Parents + SENCo</span>
+            <span>Stakeholder: Exams Officer, Invigilators</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">4</div>
+        <div class="action-content">
+          <h4>Brief Yusuf on Clash-Day Logistics</h4>
+          <p>Once arrangements are confirmed, walk Yusuf through what to expect on clash days: which paper he'll sit first, how long he'll be in isolation between papers, where he'll wait, and how glucose management will work during extended sessions.</p>
+          <div class="action-meta">
+            <span>By end of April</span>
+            <span>Owner: Parents + Yusuf</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">5</div>
+        <div class="action-content">
+          <h4>Update Revision Plan with Exam Dates</h4>
+          <p>Integrate this confirmed timetable into Yusuf's existing revision schedule. Prioritise revision by exam date order and ensure rest days are built in before the heaviest exam days. The first exam is <strong>Wednesday 6 May</strong> — English Language Reading.</p>
+          <div class="action-meta">
+            <span>Ongoing</span>
+            <span>Owner: Yusuf + Parents</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">6</div>
+        <div class="action-content">
+          <h4>Prepare Exam-Day Medical Kits</h4>
+          <p>For each exam day, prepare a kit with glucose monitor, test strips, fast-acting glucose, snacks, and water. On heavy days and clash days, pack extra supplies. Label each kit by date and session.</p>
+          <div class="action-meta">
+            <span>By end of April</span>
+            <span>Owner: Parents + Yusuf</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-number">7</div>
+        <div class="action-content">
+          <h4>Respond to School Confirming Entries</h4>
+          <p>Reply to the school's timetable email confirming that the subject entries appear correct, while raising the three items above (two clashes and one duration query). Keep the response professional and reference the specific exam codes.</p>
+          <div class="action-meta">
+            <span class="urgent">Urgent — this week</span>
+            <span>Owner: Parents</span>
+            <span>Stakeholder: Exams Officer / Mr Charlett</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- STAKEHOLDER RESPONSIBILITIES -->
+  <div class="section">
+    <div class="section-label">Part 6</div>
+    <div class="section-title">Stakeholder Responsibilities</div>
+    <div class="section-desc">A clear summary of who needs to do what.</div>
+
+    <div class="stakeholder-grid">
+      <div class="stakeholder-card">
+        <h4>Parents / Guardians</h4>
+        <ul>
+          <li>Email school this week confirming entries and raising the 3 queries</li>
+          <li>Follow up on medical access arrangements with SENCo</li>
+          <li>Prepare exam-day medical kits</li>
+          <li>Brief Yusuf on clash-day logistics</li>
+          <li>Integrate timetable into revision planning</li>
+        </ul>
+      </div>
+      <div class="stakeholder-card">
+        <h4>Yusuf</h4>
+        <ul>
+          <li>Review this timetable and confirm subjects are correct</li>
+          <li>Understand clash-day procedures once confirmed</li>
+          <li>Practise glucose management under timed exam conditions</li>
+          <li>Follow updated revision schedule aligned to exam dates</li>
+          <li>Know what to do if glucose goes high or low during an exam</li>
+        </ul>
+      </div>
+      <div class="stakeholder-card">
+        <h4>Exams Office / School</h4>
+        <ul>
+          <li>Confirm staggered sitting arrangements for the 2 clashes</li>
+          <li>Clarify RS Islam paper duration entry</li>
+          <li>Confirm medical access arrangements apply to all sessions</li>
+          <li>Brief invigilators on Yusuf's access arrangements</li>
+          <li>Provide written confirmation of all arrangements</li>
+        </ul>
+      </div>
+      <div class="stakeholder-card">
+        <h4>Teachers</h4>
+        <ul>
+          <li>Prioritise exam technique in remaining revision sessions</li>
+          <li>Ensure Yusuf is prepared for specific component formats</li>
+          <li>Flag any concerns about subject readiness</li>
+          <li>Provide past papers and mark schemes for focused practice</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Prepared 2 March 2026 · Yusuf Zulfiqar · Candidate 2264 · King Edward's School Birmingham<br>
+    This document should be reviewed alongside the official timetable issued by the school.
+  </div>
+
+</div>
+</body>
+</html>
